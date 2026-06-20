@@ -1,0 +1,5 @@
+.env
+parallax-cluster/.env
+parallax-cluster/proxies/
+parallax-cluster/docker-compose.yml
+parallax-cluster/scripts/
